@@ -1,0 +1,13 @@
+[package]
+name = "lowram-bot-ipc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+lowram-core = { path = "../core" }
+lowram-bot-tasks = { path = "../bot-tasks" }
+
+[lints]
+workspace = true

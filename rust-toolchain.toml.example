@@ -1,0 +1,5 @@
+# Copy to rust-toolchain.toml only when compiling `--features azalea-live`.
+# Default workspace builds work on stable Rust.
+[toolchain]
+channel = "nightly"
+components = ["rustfmt", "clippy"]

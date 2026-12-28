@@ -1,0 +1,22 @@
+[package]
+name = "lowram-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "lowram"
+path = "src/main.rs"
+
+[dependencies]
+lowram-core = { path = "../core" }
+lowram-jvm-tuner = { path = "../jvm-tuner" }
+lowram-modstack = { path = "../modstack" }
+lowram-net = { path = "../net" }
+lowram-win-supervisor = { path = "../win-supervisor" }
+lowram-bot-ipc = { path = "../bot-ipc" }
+lowram-bot-swarm = { path = "../bot-swarm" }
+
+[lints]
+workspace = true

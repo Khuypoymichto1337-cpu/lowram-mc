@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/jvm-tuner",
+    "crates/modstack",
+    "crates/asset-stripper",
+    "crates/net",
+    "crates/win-supervisor",
+    "crates/bot-tasks",
+    "crates/bot-ipc",
+    "crates/bot-swarm",
+    "crates/cli",
+    "crates/gui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.85"
+
+[workspace.lints.rust]
+unsafe_code = "warn"

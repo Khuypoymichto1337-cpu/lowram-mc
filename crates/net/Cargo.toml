@@ -1,0 +1,15 @@
+[package]
+name = "lowram-net"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+lowram-core = { path = "../core" }
+lowram-jvm-tuner = { path = "../jvm-tuner" }
+lowram-modstack = { path = "../modstack" }
+lowram-asset-stripper = { path = "../asset-stripper" }
+
+[lints]
+workspace = true

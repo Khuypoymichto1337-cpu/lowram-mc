@@ -1,0 +1,20 @@
+[package]
+name = "lowram-bot-swarm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[features]
+default = []
+# Enable on Rust nightly to compile the live Azalea 26.2 headless swarm runner.
+azalea-live = ["dep:azalea"]
+
+[dependencies]
+lowram-core = { path = "../core" }
+lowram-bot-tasks = { path = "../bot-tasks" }
+lowram-bot-ipc = { path = "../bot-ipc" }
+azalea = { git = "https://github.com/azalea-rs/azalea.git", optional = true }
+
+[lints]
+workspace = true

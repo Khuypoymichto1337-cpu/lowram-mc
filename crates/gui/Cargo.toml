@@ -1,0 +1,27 @@
+[package]
+name = "lowram-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "lowram-gui"
+path = "src/main.rs"
+
+[features]
+default = []
+# Enable to compile the native eframe/egui Windows desktop UI.
+desktop = ["dep:eframe"]
+
+[dependencies]
+lowram-core = { path = "../core" }
+lowram-jvm-tuner = { path = "../jvm-tuner" }
+lowram-modstack = { path = "../modstack" }
+lowram-net = { path = "../net" }
+lowram-bot-ipc = { path = "../bot-ipc" }
+lowram-bot-swarm = { path = "../bot-swarm" }
+eframe = { version = "0.31", optional = true }
+
+[lints]
+workspace = true
